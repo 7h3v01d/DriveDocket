@@ -1,0 +1,141 @@
+App Name: DriveDocket
+
+Core Features:
+
+
+
+
+
+Dashboard Overview: Dashboard view with customizable financial performance summary cards, including quick add functionality for income and expenses.
+
+
+
+Income Tracking: Income tracking module to log and manage all business income.
+
+
+
+Expense Tracking: Expense tracking module to log and manage business expenses with receipt upload feature.
+
+
+
+Mileage Tracking: Mileage tracking module to log and manage all business mileage.
+
+
+
+Asset Management: Assets tracking module to log and manage all assets with automatic depreciation schedules calculation.
+
+
+
+AI Financial Assistant: Financial Assistant: A chat tool that answers financial questions and assists in adding entries.
+
+
+
+AI Receipt Scanning: Receipt Scanning: AI flow to extract data from receipt images and pre-fill expense forms.
+
+
+
+PAYG Instalment Tracking: A module to log Pay-As-You-Go tax instalments made to the ATO.
+
+
+
+Budgeting Module: A feature allowing users to set monthly budgets for different expense categories and track their spending against them.
+
+
+
+To-Do List Management: A simple task manager for financial reminders and goals.
+
+
+
+Investment Portfolio: A module for users to manually track their stock and other investment holdings.
+
+
+
+Recurring Entries System: The ability to create templates for recurring income and expenses (e.g., weekly payouts, monthly phone bills) that are automatically generated on their due date.
+
+
+
+"What If" Scenarios Page: A dedicated page for the AI to run financial scenarios based on user input.
+
+
+
+Data Management & Reporting:
+
+
+
+
+
+CSV Import/Export: Every data module (Income, Expenses, Mileage, etc.) must have robust CSV import with data validation and export capabilities.
+
+
+
+Full JSON Backup & Restore: A one-click tool in Settings to download a complete backup of all application data and restore from that file.
+
+
+
+Printable Reports: Generate detailed, printable reports for Quarterly BAS lodgements and End-of-Financial-Year summaries.
+
+Enhance User Experience (UX) Details:
+
+
+
+
+
+Global Search: Implement an app-wide search dialog, accessible with Cmd/Ctrl+K, to instantly find any entry (income, expense, asset, etc.).
+
+
+
+Onboarding Wizard: A step-by-step wizard for new users to set up their profile, vehicle, and initial tax preferences.
+
+
+
+Customizable Dashboard: Explicitly state that users can show, hide, and reorder the summary cards on their dashboard.
+
+
+
+Theme Switcher: Include a theme switcher in the settings to allow users to choose from several pre-defined color palettes, in addition to the system's light/dark mode.
+
+Style Guidelines:
+
+
+
+
+
+Primary color: Deep blue (#3F51B5) to convey trust and reliability.
+
+
+
+Background color: Light blue (#E3F2FD) for a clean, calm backdrop.
+
+
+
+Accent color: Teal (#009688) to highlight key actions and data points.
+
+
+
+Font: Use 'Inter' (sans-serif) exclusively for both headlines and body text to ensure a modern, clean, and consistent user interface.
+
+
+
+Use a set of clear, professional icons for navigation and data representation.
+
+
+
+AppShell with collapsible sidebar for navigation and a header for user profile and search.
+
+
+
+Subtle transitions and animations for user interactions, providing a smooth user experience.
+
+Critical Technical Requirements:
+
+To avoid the build errors it's crucial to specify this from the start:
+
+
+
+
+
+Build Configuration: The Next.js webpack configuration must be set up from the beginning to use browser-compatible polyfills for Node.js modules like stream and zlib. Use stream-browserify and browserify-zlib. This is non-negotiable to prevent build failures.
+
+
+
+Firestore Security Rules: The rules must be configured to allow authenticated users to read and write their own data (e.g., allow read, write on /users/{userId}/{document=**} if request.auth.uid == userId). This is to avoid being locked out of the database.

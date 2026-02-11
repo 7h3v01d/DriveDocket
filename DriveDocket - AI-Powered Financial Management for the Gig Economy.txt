@@ -1,0 +1,51 @@
+DriveDocket: AI-Powered Financial Management for the Gig Economy
+
+DriveDocket is a comprehensive, AI-enhanced financial management application designed specifically for sole traders in the gig economy, such as delivery drivers and rideshare operators. This platform simplifies the complexities of tracking income, managing expenses, preparing for tax obligations, and managing investments, allowing users to maximize their earnings and minimize administrative overhead.
+
+Built with Next.js, Firebase, ShadCN UI, and Genkit, DriveDocket provides a seamless, responsive, and intelligent experience from desktop to mobile.
+
+## Key Features
+
+### 1. Comprehensive Financial Tracking
+The core of DriveDocket is a robust suite of tools for logging every aspect of a sole trader's financial life.
+
+- **Income Management:** Log earnings from multiple platforms (Uber Eats, DoorDash, etc.) with support for GST calculations and BAS categorization.
+- **Expense Management:** A detailed expense module differentiates between general costs and vehicle-specific fuel purchases. Includes receipt capture via camera or file upload.
+- **Mileage Logging:** Accurately track business vs. personal travel distances. Supports both manual entry and live GPS trip tracking with odometer readings.
+- **Asset Management:** Manage depreciating capital assets (like vehicles, phones, or laptops) with automatic depreciation schedule calculations (Prime Cost or Diminishing Value).
+- **Tax & Task Management:** Keep records of PAYG tax instalments and manage important financial tasks with a dedicated To-Do list.
+- **Investment Portfolio:** Manually track stock and investment holdings to keep a complete picture of your financial assets.
+
+### 2. AI-Powered Intelligence
+DriveDocket's key differentiator is its suite of intelligent features designed to automate tasks and provide actionable insights.
+
+- **Conversational Financial Assistant:** Ask complex questions about your finances in plain English (e.g., "How much tax do I owe this year?") and receive detailed, calculated answers.
+- **Receipt & Odometer Scanning:** Use your device's camera to automatically scan and parse data from receipts and car odometers, drastically reducing manual data entry.
+- **"What If" Scenario Planning:** An AI-powered tool to explore financial scenarios, such as "What if my income increases by 15%?" or "What's the tax impact of buying a new car?", providing clear summaries of the potential outcomes.
+- **Proactive Insights & Suggestions:** The dashboard features AI-generated insights that warn you about potential issues (like nearing a tax deadline) and suggest relevant to-do items or budget categories based on your data.
+
+### 3. Robust Data Management & Reporting
+We believe users should always be in control of their data.
+
+- **CSV Import/Export:** Each data module (Income, Expenses, etc.) features a powerful CSV import tool with data validation, preview, and duplicate detection. Users can also export filtered data at any time.
+- **Full JSON Backup & Restore:** A one-click tool to download a complete backup of all application data and settings. Restore your entire account state from this file at any time.
+- **Printable Reports:** Generate detailed, printable reports for Quarterly BAS lodgements or End-of-Financial-Year summaries, perfect for sharing with an accountant.
+- **MYOB Export:** Generate a General Journal export file compatible with MYOB accounting software.
+
+### 4. User-Centric Design & Experience
+DriveDocket is designed to be intuitive and adaptable to the user's needs.
+
+- **Customizable Dashboard:** Users can show or hide financial summary widgets to create a personalized dashboard that focuses on the metrics most important to them.
+- **Multi-Vehicle Support:** Manage a fleet of vehicles, assign expenses and mileage logs to specific vehicles, and maintain separate logbook percentages for each.
+- **Personalization:** Multiple color themes and a system-aware light/dark mode allow users to tailor the app's appearance.
+- **Global Search:** An app-wide search (`Cmd/Ctrl+K`) allows for instantly finding any income, expense, mileage, asset, or tax entry.
+- **Recurring Entries:** Automate regular income and expenses by creating templates that generate entries automatically when they are due.
+- **Guided Onboarding:** A step-by-step wizard helps new users set up their profile, vehicle, and tax preferences correctly from the start.
+
+## Subscription Model
+DriveDocket operates on a freemium model.
+- **Free Tier:** Provides access to all core financial tracking features, making it a powerful tool for anyone starting out.
+- **Pro Tier:** Unlocks the full suite of AI-powered features, including the Financial Assistant, all scanning capabilities, proactive insights, and scenario planning.
+
+---
+*This README provides an overview of the application's capabilities as of the latest version.*

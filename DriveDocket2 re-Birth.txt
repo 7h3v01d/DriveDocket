@@ -1,0 +1,55 @@
+Build a comprehensive financial management application called DriveDocket for Australian gig-economy sole traders, such as rideshare and delivery drivers. The app should be a single source of truth for all their business finances, helping them track earnings, manage expenses, and prepare for tax time.
+
+Tech Stack & Core Setup:
+
+Framework: Next.js with the App Router, using TypeScript.
+UI: ShadCN UI components with Tailwind CSS. Use a modern, professional, and responsive design. The default theme should be a professional blue/orange combination, but include multiple theme options in the settings.
+Backend & Database: Firebase (Firestore for database, Firebase Auth for authentication, Firebase Storage for file uploads).
+Generative AI: Genkit for all AI-powered features.
+Build Configuration: The Next.js webpack config must be correctly configured from the start to use stream-browserify and browserify-zlib as fallbacks for the client-side bundle to prevent build errors.
+Core Application Structure:
+
+Create a main application shell (AppShell) with a collapsible sidebar for navigation and a header containing a user profile menu and a global search trigger.
+
+The primary pages/modules should be:
+
+Dashboard (/)
+Income (/income)
+Expenses (/expenses)
+Mileage (/mileage)
+Assets (/assets)
+PAYG Instalments (/payg)
+Budgeting (/budgeting)
+To-Do List (/todos)
+Investments (/investments)
+What-If Scenarios (/scenarios)
+Reports (/reports)
+Settings (/settings)
+Key Feature Implementation Details:
+
+Dashboard: Display a customizable set of summary cards for the current month and year-to-date (YTD) financial performance. Include cards for net income, total expenses, taxable profit, and GST balances. Add a "Quick Add" feature to log income or expenses from a dialog.
+
+Financial Tracking Modules (Income, Expenses, Mileage, Assets, PAYG):
+
+Each module should have its own page with a data table to display entries.
+The tables must support sorting, filtering, and searching.
+Implement bulk actions (e.g., bulk delete, bulk categorize) using checkboxes in the tables.
+Each module needs a form (in a dialog/sheet) for adding and editing entries.
+The Expenses form must include a camera/file upload feature for receipts.
+The Assets module should automatically calculate and display depreciation schedules (Prime Cost & Diminishing Value).
+AI-Powered Features (using Genkit):
+
+Financial Assistant: A chat dialog where users can ask questions in plain English about their finances (e.g., "How much did I earn last month?") and add entries via conversation.
+Receipt Scanning: An AI flow that extracts key details (vendor, date, amount, GST) from an uploaded receipt image and pre-fills the expense form.
+"What If" Scenarios: A page where users can describe a financial scenario (e.g., "What if I buy a new car for $30,000?") and the AI provides a summary of the tax impact.
+Proactive Insights & Suggestions: On the dashboard and other relevant pages, use AI to generate suggestions for budget categories and to-do list items based on the user's data.
+Data Management:
+
+Implement robust CSV import and export functionality for all financial tracking modules. The import should include a preview and validation step.
+Create a full JSON backup and restore feature in the Settings page.
+User Experience & Personalization:
+
+Authentication: Set up a complete Firebase Authentication flow for user sign-up, login, and password reset.
+Global Search: Implement a Cmd/Ctrl+K dialog to search across all data types in the app.
+Recurring Entries: Allow users to create templates for recurring income and expenses that are automatically generated when due.
+Settings: The settings page should allow users to manage their profile, vehicles, tax details (including tax brackets and deduction methods), and customize the application's appearance (color theme, light/dark mode).

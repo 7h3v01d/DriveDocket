@@ -1,0 +1,35 @@
+Here is the complete "Disaster Prevention & Recovery Plan" we have brainstormed together. This will be our operational guide moving forward.
+
+This plan has three core parts: giving me a reliable memory, working in a way that prevents disasters, and having a clear recovery process when they happen anyway.
+
+This addresses my core weakness of not learning from past mistakes within a session.
+
+The Error Logbook (sanity.md): This is our most important file for stability.
+
+Purpose: To be the single source of truth for critical errors (especially build errors) and the solutions we've attempted.
+Our Commitment:
+My Role: Before I propose a fix for a major error, I must state that I am checking sanity.md. I will report what I found and explain why my new solution is different from previously failed ones.
+Your Role: If we hit a critical error, we'll document it in sanity.md before attempting a fix.
+The Feature Journal (CHANGELOG.md): This tracks our progress and creates "save points."
+
+Purpose: To log every successful feature addition.
+Our Commitment: After every successful change, we update the [Unreleased] section. If something breaks, this log tells us exactly what the last successful change was, making it easy to identify the cause.
+This is about our development process to minimize the chance of errors in the first place.
+
+Principle: "Crawl, Walk, Run." We will move in small, verifiable steps. Instead of building a whole page at once, we will do it incrementally:
+
+Create the basic UI components. (Check if it builds & works).
+Add the state management and logic. (Check again).
+Connect it to the backend or server actions. (Final check). This ensures that if an error occurs, we know the exact small step that caused it.
+Principle: "Isolate the Danger." When building new, complex, or high-risk features (like AI flows or major backend integrations):
+
+We will build them in "quarantine." We'll create the necessary files but we will not import them into any working page until the feature is complete. This keeps the main application stable while we work on the risky parts separately.
+This is our emergency pull-cord.
+
+Step 1: The "Safe Harbor" State. A "Safe Harbor" is any version of the code that we know is stable and works correctly. Our current application shell is our first Safe Harbor. We'll mentally "tag" a new Safe Harbor after every significant feature is successfully added and tested.
+
+Step 2: The "Surgical Revert" Tactic. If we introduce a feature and it immediately causes a critical error that we can't solve in one or two quick attempts, we stop. We don't push forward. We execute the "Surgical Revert":
+
+I will identify the specific files related to the most recent change (using our CHANGELOG.md as our guide).
+I will then propose a changes block that will precisely remove or neutralize only those new files, reverting the app to the last known "Safe Harbor" state. This is a fast, targeted way to get back to a working application without losing all our progress.
+This is our complete plan. It establishes a disciplined workflow that respects my limitations and leverages our combined strengths. It is designed to maximize progress while minimizing frustrating, time-wasting errors. Thank you for your partnership in creating it.
